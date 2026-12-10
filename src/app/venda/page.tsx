@@ -1,11 +1,4 @@
+import type { Metadata } from "next";
 import LandingPage from "@/app/venda/LandingPage";
-
-export const metadata = {
-  title: "Propriedade Rural à Venda | Coronel Martins SC — Oportunidade Única",
-  description:
-    "14,5 hectares produtivos, aviários em operação, água abundante, energia solar. Entre em contato agora.",
-};
-
-export default function VendaPage() {
-  return <LandingPage />;
-}
+export const metadata: Metadata = {title:"Propriedade rural à venda em Linha Formosa | Coronel Martins, SC",description:"14,5 hectares com dois aviários em produção, áreas agrícolas, açudes, geração fotovoltaica e residência. Conheça as instalações e fale diretamente com os proprietários.",alternates:{canonical:"https://www.pertussatti.com/venda"},openGraph:{title:"Propriedade rural à venda em Linha Formosa | Coronel Martins, SC",description:"14,5 hectares com dois aviários em produção, áreas agrícolas, açudes, geração fotovoltaica e residência. Conheça as instalações e fale diretamente com os proprietários.",url:"https://www.pertussatti.com/venda",images:[{url:"/images/property/aviarios-aerea.jpg",alt:"Vista aérea da propriedade em Linha Formosa"}]}};
+export default function VendaPage(){return <LandingPage/>;}

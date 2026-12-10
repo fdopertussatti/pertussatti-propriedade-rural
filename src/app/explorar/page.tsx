@@ -1,4 +1,4 @@
 import type { Metadata } from "next";
 import Experience from "./Experience";
-export const metadata: Metadata = {title:"Linha Formosa | Experiência imersiva",description:"Explore a propriedade rural em Coronel Martins por fotografias reais, perspectivas aéreas e capítulos interativos."};
+export const metadata: Metadata = {title:"Conheça a propriedade rural Linha Formosa | Coronel Martins, SC",description:"14,5 hectares com dois aviários em produção, áreas agrícolas, açudes, geração fotovoltaica e residência. Conheça as instalações e fale diretamente com os proprietários.",alternates:{canonical:"https://www.pertussatti.com/explorar"},openGraph:{title:"Conheça a propriedade rural Linha Formosa",description:"14,5 hectares com dois aviários em produção, áreas agrícolas, açudes, geração fotovoltaica e residência. Conheça as instalações e fale diretamente com os proprietários.",url:"https://www.pertussatti.com/explorar",images:[{url:"/images/property/aviarios-aerea.jpg",alt:"Vista aérea da propriedade em Linha Formosa"}]}};
 export default function ExplorePage(){return <Experience/>;}
