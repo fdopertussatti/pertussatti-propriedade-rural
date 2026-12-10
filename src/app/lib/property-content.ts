@@ -4,7 +4,7 @@ export const propertyChapters: PropertyChapter[] = [
     "id": "producao",
     "tag": "Avicultura",
     "headline": "Estrutura avícola em operação",
-    "intro": "A propriedade conta com dois aviários destinados à produção integrada de frangos de corte à Aurora por meio da Cooperalfa. O segundo aviário foi reformado e modernizado, segundo o cadastro original.",
+    "intro": "Dois aviários em operação para a produção integrada de frangos de corte à Aurora por meio da Cooperalfa. O segundo aviário passou por reforma e modernização.",
     "facts": [
       [
         "2.700 m²",
@@ -26,25 +26,24 @@ export const propertyChapters: PropertyChapter[] = [
     "details": [
       [
         "Integração comercial",
-        "Produção integrada à Aurora via Cooperalfa, com canal de comercialização estruturado. A continuidade e as condições da integração devem ser confirmadas."
+        "A integração à Aurora via Cooperalfa oferece uma estrutura de comercialização para a produção avícola. As condições de continuidade da parceria podem ser tratadas durante a negociação."
       ],
       [
         "Infraestrutura produtiva",
-        "Dois aviários em operação, silos e equipamentos de apoio. A estrutura existente permite avaliar a continuidade da atividade sem implantação integral de novas instalações."
+        "Os aviários contam com silos e equipamentos de apoio, formando uma estrutura destinada à continuidade da atividade."
       ]
     ],
     "images": [
       "poultry",
       "interior",
-      "silos",
-      "aerial3"
+      "silos"
     ]
   },
   {
     "id": "agua",
     "tag": "Recursos hídricos",
     "headline": "Água e piscicultura",
-    "intro": "Três fontes naturais, dois açudes destinados à produção de peixes, uma cisterna e um reservatório dedicado ao gado. O cadastro original informa que as fontes permanecem ativas mesmo em períodos de estiagem.",
+    "intro": "Três fontes naturais, dois açudes em produção de peixes, uma cisterna e um reservatório dedicado ao gado compõem a infraestrutura hídrica. As fontes permanecem ativas inclusive em períodos de estiagem, conforme informações dos proprietários.",
     "facts": [
       [
         "3",
@@ -66,28 +65,27 @@ export const propertyChapters: PropertyChapter[] = [
     "details": [
       [
         "Piscicultura",
-        "Os dois açudes, com área total de 4.914 m², são descritos como produtivos. O primeiro possui aerador para apoio à atividade."
+        "Os dois açudes somam 4.914 m² e são utilizados na produção de peixes. O maior possui aerador para auxiliar na oxigenação da água."
       ],
       [
         "Cisterna e abastecimento",
-        "Dimensões cadastradas: 45 × 10 × 3 m. A capacidade de 1,6 milhão de litros informada no anúncio precisa ser reconciliada com as dimensões e o volume útil antes da negociação."
+        "A cisterna tem dimensões aproximadas de 45 × 10 × 3 m. A capacidade declarada é de 1,6 milhão de litros, com volume útil a confirmar por medição."
       ],
       [
-        "Sinergia entre atividades",
-        "O desidratador pode ser utilizado na preparação de insumos para alimentação dos peixes, conforme a descrição original. Há reservatório dedicado ao abastecimento do gado."
+        "Integração das atividades",
+        "O desidratador pode auxiliar na preparação de insumos para a alimentação dos peixes. A criação de gado dispõe de reservatório próprio."
       ]
     ],
     "images": [
       "water",
-      "arrival",
-      "aerial3"
+      "pondsAerial"
     ]
   },
   {
     "id": "terra",
     "tag": "Território",
     "headline": "Diversificação do uso da terra",
-    "intro": "São 14,5 hectares de área total, com agricultura, pecuária, silvicultura e reserva legal. O cadastro indica áreas já preparadas para criação de gado.",
+    "intro": "Os 14,5 hectares reúnem áreas agrícolas, pastagens, eucaliptos e reserva legal. A diversidade do uso do solo permite combinar diferentes atividades rurais.",
     "facts": [
       [
         "14,5 ha",
@@ -109,25 +107,23 @@ export const propertyChapters: PropertyChapter[] = [
     "details": [
       [
         "Agricultura e pecuária",
-        "Áreas de cultivo, pastagem e reservatório para gado. O potencial de ampliação agrícola deve respeitar as condições do terreno e as restrições aplicáveis."
+        "Áreas destinadas ao cultivo e à criação de gado, com pastagens e reservatório dedicado. A ampliação agrícola está condicionada às características do terreno e às exigências ambientais."
       ],
       [
         "Silvicultura e reserva legal",
-        "Cerca de 3 hectares de eucaliptos, com potencial de aproveitamento da madeira. O site original descreve a reserva legal como regularizada; a documentação deve ser conferida."
+        "Cerca de 3 hectares de eucaliptos, com potencial de aproveitamento da madeira. A propriedade dispõe de reserva legal, cuja documentação pode ser consultada durante a negociação."
       ]
     ],
     "images": [
       "fields",
-      "aerial2",
-      "trees",
-      "land"
+      "trees"
     ]
   },
   {
     "id": "energia",
     "tag": "Energia",
     "headline": "Energia solar e infraestrutura elétrica",
-    "intro": "Usina fotovoltaica conectada à rede (on-grid), com geração de energia e compensação de excedentes por créditos na concessionária, segundo o cadastro original.",
+    "intro": "O sistema fotovoltaico on-grid gera energia e permite a compensação de excedentes por créditos junto à concessionária.",
     "facts": [
       [
         "57",
@@ -149,28 +145,27 @@ export const propertyChapters: PropertyChapter[] = [
     "details": [
       [
         "Sistema on-grid",
-        "O sistema opera sem necessidade de baterias para a compensação de energia. O fornecimento da rede atende a propriedade quando a produção solar é insuficiente; a usina on-grid não garante funcionamento durante interrupções da rede."
+        "A geração fotovoltaica complementa o fornecimento da rede elétrica, sem necessidade de baterias para a compensação de energia."
       ],
       [
         "Rede trifásica",
-        "A rede da concessionária encontra-se a aproximadamente 1,7 km, de acordo com o anúncio. Uma eventual extensão depende de avaliação técnica e da concessionária."
+        "A rede trifásica da concessionária está a aproximadamente 1,7 km. Uma eventual extensão depende de avaliação técnica."
       ],
       [
-        "Gerador",
-        "Gerador Bambozzi de 80 kVA, com motor Mercedes-Benz 1113, destinado ao apoio em interrupções de energia."
+        "Gerador de apoio",
+        "Gerador Bambozzi de 80 kVA com motor Mercedes-Benz 1113, destinado ao apoio em interrupções do fornecimento de energia."
       ]
     ],
     "images": [
       "aerial3",
-      "energy",
-      "poultry"
+      "energy"
     ]
   },
   {
     "id": "equipamentos",
     "tag": "Equipamentos",
     "headline": "Recursos para a operação rural",
-    "intro": "A infraestrutura descrita na página de venda inclui máquinas, equipamentos e conectividade para as atividades da propriedade. Os itens integrantes da negociação devem ser confirmados diretamente com os proprietários.",
+    "intro": "Máquinas, implementos agrícolas e conectividade complementam a estrutura produtiva da propriedade. A relação de itens inclusos pode ser confirmada diretamente na negociação.",
     "facts": [
       [
         "Valmet 62 ID",
@@ -188,7 +183,7 @@ export const propertyChapters: PropertyChapter[] = [
       ],
       [
         "Desidratador",
-        "Equipamento descrito como recurso para preparação de alimentação destinada à piscicultura."
+        "Equipamento que pode auxiliar na preparação de insumos para alimentação dos peixes."
       ],
       [
         "Conectividade",
@@ -196,16 +191,14 @@ export const propertyChapters: PropertyChapter[] = [
       ]
     ],
     "images": [
-      "energy",
-      "silos",
-      "interior"
+      "implement"
     ]
   },
   {
     "id": "moradia",
     "tag": "Residência",
     "headline": "Uma casa para viver no campo",
-    "intro": "Residência mista de dois pisos, descrita no anúncio como em ótimo estado e pronta para morar, com salas, varandas e pomar com diversidade de frutas.",
+    "intro": "Residência mista de dois pisos, com três quartos, dois banheiros, salas, varandas e pomar com diversidade de frutas. Um espaço para morar em meio à natureza, próximo às atividades produtivas.",
     "facts": [
       [
         "120 m²",
@@ -227,21 +220,20 @@ export const propertyChapters: PropertyChapter[] = [
     "details": [
       [
         "Ambientes e entorno",
-        "A residência integra moradia e atividades produtivas em um mesmo espaço, com jardim, vegetação, áreas de convivência e pomar."
+        "Jardim, vegetação, áreas de convivência e pomar complementam o ambiente residencial."
       ]
     ],
     "images": [
       "house",
       "homeAerial",
-      "orchard",
-      "arrival"
+      "orchard"
     ]
   },
   {
     "id": "localizacao",
     "tag": "Localização",
     "headline": "Linha Formosa, Coronel Martins",
-    "intro": "A propriedade está situada em Linha Formosa, no oeste de Santa Catarina, próxima ao centro de Coronel Martins e à rodovia SC-482.",
+    "intro": "Situada em Linha Formosa, no oeste de Santa Catarina, a propriedade combina a tranquilidade do campo com a proximidade do centro de Coronel Martins e da rodovia SC-482.",
     "facts": [
       [
         "3 km",
@@ -255,17 +247,16 @@ export const propertyChapters: PropertyChapter[] = [
     "details": [
       [
         "Acesso e serviços",
-        "Proximidade de comércio e serviços municipais, com fácil acesso segundo o anúncio original."
+        "O acesso à propriedade é facilitado pela proximidade da rodovia e dos serviços municipais."
       ],
       [
         "Condições locais",
-        "O anúncio original descreve uma posição favorável em relação a eventos climáticos e geadas. Essa característica deve ser avaliada localmente, sem garantia de proteção contra extremos climáticos."
+        "A posição do terreno pode favorecer a proteção das atividades rurais em determinadas condições climáticas. As condições específicas de exposição devem ser avaliadas no local."
       ]
     ],
     "images": [
       "arrival",
-      "land",
-      "aerial2"
+      "region"
     ]
   }
 ];

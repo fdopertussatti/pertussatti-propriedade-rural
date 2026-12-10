@@ -111,6 +111,86 @@ export const photos: Photo[] = [
     "src": "/images/property/pomar.jpg",
     "alt": "Árvore e vegetação próximas à área residencial",
     "illustrative": false
+  },
+  {
+    "id": "region",
+    "category": "Paisagem",
+    "title": "Panorama da região",
+    "src": "/images/property/regiao.jpg",
+    "alt": "Vista ampla do relevo e das áreas rurais da região",
+    "illustrative": false
+  },
+  {
+    "id": "territory",
+    "category": "Paisagem",
+    "title": "Mosaico de lavouras e vegetação",
+    "src": "/images/property/territorio.jpg",
+    "alt": "Vista aérea de campos e áreas arborizadas da região",
+    "illustrative": false
+  },
+  {
+    "id": "slope",
+    "category": "Paisagem",
+    "title": "Vista das encostas",
+    "src": "/images/property/encosta.jpg",
+    "alt": "Vista oblíqua de encostas, áreas cultivadas e aviários",
+    "illustrative": false
+  },
+  {
+    "id": "cropland",
+    "category": "Paisagem",
+    "title": "Lavouras vistas do alto",
+    "src": "/images/property/lavouras-aerea.jpg",
+    "alt": "Vista aérea das lavouras e da vegetação no entorno dos aviários",
+    "illustrative": false
+  },
+  {
+    "id": "pondsAerial",
+    "category": "Água",
+    "title": "Açudes e entorno",
+    "src": "/images/property/vista-agua.jpg",
+    "alt": "Vista aérea das instalações e dos açudes",
+    "illustrative": false
+  },
+  {
+    "id": "vegetation",
+    "category": "Paisagem",
+    "title": "Vegetação natural",
+    "src": "/images/property/vegetacao.jpg",
+    "alt": "Vegetação arbustiva sob céu aberto",
+    "illustrative": false
+  },
+  {
+    "id": "shade",
+    "category": "Residência",
+    "title": "Sombra e vegetação",
+    "src": "/images/property/jardim-sombra.jpg",
+    "alt": "Árvores e vegetação junto às construções",
+    "illustrative": false
+  },
+  {
+    "id": "implement",
+    "category": "Infraestrutura",
+    "title": "Implemento agrícola",
+    "src": "/images/property/implemento.jpg",
+    "alt": "Implemento metálico em área de apoio rural",
+    "illustrative": false
+  },
+  {
+    "id": "treeDetail",
+    "category": "Residência",
+    "title": "Detalhe da vegetação",
+    "src": "/images/property/arvore-frutifera.jpg",
+    "alt": "Detalhe de galhos e folhas de uma árvore",
+    "illustrative": false
+  },
+  {
+    "id": "garden",
+    "category": "Residência",
+    "title": "Jardim e paisagem",
+    "src": "/images/property/jardim-paisagem.jpg",
+    "alt": "Vegetação e plantas na área externa",
+    "illustrative": false
   }
 ];
 export const getPhoto = (id: string) => photos.find(p=>p.id===id) ?? photos[0];
